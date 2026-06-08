@@ -24,17 +24,13 @@ This project is an HR analytics dashboard created in Microsoft Excel using the I
 
 ## Dashboard Screenshots
 
-### Main Dashboard
-![](Screenshots/dashboard_main.png)
+![](HR-Employee-Attrition-Dashboard/Screenshots/dashboard_main.png)
 
-### Employee Attrition by Department
-![](Screenshots/department_chart.png)
+![](HR-Employee-Attrition-Dashboard/Screenshots/department_chart.png)
 
-### Attrition by Gender
-![](Screenshots/gender_chart.png)
+![](HR-Employee-Attrition-Dashboard/Screenshots/gender_chart.png)
 
-### Attrition by Age Group
-![](Screenshots/age_group_chart.png)
+![](HR-Employee-Attrition-Dashboard/Screenshots/age_group_chart.png)
 
 ---
 
